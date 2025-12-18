@@ -1,5 +1,3 @@
-<!-- Keywords: SignConnect, Assistive Communication, Deaf Community, Sign Language, Accessibility, Inclusive Technology, Graduation Project -->
-
 # 👋 Welcome to SignConnect
 
 > Assistive Communication Platform | Bridging Sign Language and Society
@@ -16,7 +14,7 @@
 
 🔹 The project focuses on reducing communication gaps in everyday and critical situations by providing a practical, reliable, and inclusive solution.
 
-🌐 Official Website: [https://www.signconnect.digital](https://www.signconnect.digital)
+🌐 Official Website: [https://signconnect.digital](https://signconnect.digital)
 
 ---
 
@@ -24,9 +22,9 @@
 
 SignConnect aims to create a **bidirectional communication experience** between sign language users and non-signers.
 
-- Enables clear understanding between both sides  
-- Supports communication without requiring prior sign language knowledge  
-- Designed to function in real-world environments  
+- Enables clear understanding between both sides
+- Supports communication without requiring prior sign language knowledge
+- Designed to function in real-world environments
 
 > The project prioritizes usability, accessibility, and social inclusion.
 
@@ -34,11 +32,11 @@ SignConnect aims to create a **bidirectional communication experience** between 
 
 ## 🎯 Project Objectives
 
-- ✅ Promote inclusive communication  
-- ✅ Support Deaf & Hard-of-Hearing individuals in daily interactions  
-- ✅ Reduce misunderstanding in sensitive environments  
-- ✅ Improve accessibility in public and professional spaces  
-- ✅ Encourage equal participation in society  
+- ✅ Promote inclusive communication
+- ✅ Support Deaf & Hard-of-Hearing individuals in daily interactions
+- ✅ Reduce misunderstanding in sensitive environments
+- ✅ Improve accessibility in public and professional spaces
+- ✅ Encourage equal participation in society
 
 ---
 
@@ -46,36 +44,45 @@ SignConnect aims to create a **bidirectional communication experience** between 
 
 SignConnect is designed to be applicable across multiple contexts, including:
 
-- 🏥 Healthcare & medical consultations  
-- 🎓 Educational environments  
-- 🏛 Public services & government facilities  
-- 🏢 Workplaces & professional communication  
-- 🧑‍🤝‍🧑 Daily social interactions  
+- 🏥 Healthcare & medical consultations
+- 🎓 Educational environments
+- 🏛 Public services & government facilities
+- 🏢 Workplaces & professional communication
+- 🧑‍🤝‍🧑 Daily social interactions
+
+---
+
+## 📖 Documentation & Wiki
+
+For comprehensive details, user guides, and the project's knowledge base, please visit our official Wiki.
+
+🔗 **Explore the Wiki:** [wiki.signconnect.digital](https://wiki.signconnect.digital/)
 
 ---
 
 ## 🎓 Academic Context
 
-- 🎓 Graduation Project  
-- 📍 Faculty of Computers & Information Sciences  
-- 🧠 Focus Area:  
-  - Assistive Systems  
-  - Accessibility  
-  - Human-Centered Design  
+- 🎓 Graduation Project
+- 📍 Faculty of Computers & Information Sciences
+- 🧠 Focus Area:
+  - Assistive Systems
+  - Accessibility
+  - Human-Centered Design
 
 ---
 
 ## 📬 Contact & Project Info
 
-🌐 Website: [https://www.signconnect.digital](https://www.signconnect.digital)  
+🌐 Website: [https://signconnect.digital](https://signconnect.digital)
+📚 Wiki: [https://wiki.signconnect.digital](https://wiki.signconnect.digital)
 📧 Email: **info@signconnect.digital**
 
 ---
 
 ## 🧠 SignConnect Vision
 
-> Empowering communication.  
-> Enabling inclusion.  
+> Empowering communication.
+> Enabling inclusion.
 > Connecting society.
 
 <p align="center">
